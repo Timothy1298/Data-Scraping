@@ -1,0 +1,13 @@
+beautifulsoup4
+httpx
+APScheduler
+python-dateutil
+playwright
+playwright-stealth
+yt-dlp
+snscrape
+google-api-python-client
+sqlalchemy
+cloudscraper
+requests
+flask
